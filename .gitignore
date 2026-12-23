@@ -1,0 +1,7 @@
+jdk/
+sdk/
+build/
+*.keystore
+*.apk
+*.class
+*.dex
